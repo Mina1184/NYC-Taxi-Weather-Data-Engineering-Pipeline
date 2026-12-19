@@ -1,0 +1,9 @@
+{
+  "not_null_keys": 0,
+  "dropoff_after_pickup": 870,
+  "valid_distance_0_to_100": 60430,
+  "valid_fare_0_to_500": 38387,
+  "valid_passengers_1_to_6": 31525,
+  "valid_zone_reference": 0,
+  "pickup_inside_month": 18
+}
